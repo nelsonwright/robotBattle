@@ -10,7 +10,7 @@ Feel free to get in touch if you want to get involved, or submit a pull request.
 
 You can find me at:
 
-me@nelsonwright.co.uk
+nelsonwright@protonmail.com
 
 Thanks,
 
